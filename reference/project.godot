@@ -1,0 +1,19 @@
+config_version=5
+
+[application]
+config/name="Ash Orchard"
+run/main_scene="res://table.tscn"
+config/features=PackedStringArray("4.4","GL Compatibility")
+
+[display]
+window/size/viewport_width=1536
+window/size/viewport_height=960
+window/size/window_width_override=1152
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.059,0.060,0.10,1)

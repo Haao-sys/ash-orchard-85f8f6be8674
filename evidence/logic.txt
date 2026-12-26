@@ -1,0 +1,11 @@
+$ godot --headless --path reference --quit-after 90 --script res://verify.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+R1   160 seeds x 5 floors = 800 distinct connected maps, exclusive spawns, deterministic.
+R2   six directions, resources, movement, collision, all four intentions and lockouts.
+R3   seeds, all pickups, vent cadence, turn order, stairs, Crown lock and eight grafts.
+R4   7029/0 gates [18, 39, 61, 82, 111] score 1262 HP 21 grafts [4, 2, 6, 0] kills 20 shots 11 blinks 17
+R4   7029/1 gates [20, 42, 65, 87, 115] score 1332 HP 16 grafts [4, 5, 1, 0] kills 24 shots 17 blinks 21
+R4   530108/0 gates [23, 43, 68, 93, 128] score 1342 HP 21 grafts [7, 6, 0, 4] kills 24 shots 17 blinks 12
+R4   999999/1 gates [19, 38, 55, 81, 105] score 1326 HP 13 grafts [0, 1, 4, 5] kills 24 shots 21 blinks 14
+MODEL 86714 checks, 0 failed

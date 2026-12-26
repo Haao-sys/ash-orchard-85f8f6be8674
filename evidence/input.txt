@@ -1,0 +1,4 @@
+$ godot --headless --path reference --quit-after 90 --script res://play.gd
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+SCENE 207 checks, 0 failed. Input edges, mouse ray, pause, six digits, loss, win, replay. Score 1262 in 111 turns.
